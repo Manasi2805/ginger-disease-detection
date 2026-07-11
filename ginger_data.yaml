@@ -1,0 +1,9 @@
+path: ./Ginger_YOLO_Dataset  # root dir
+train: images/train
+val: images/val
+
+# Class names matching your folders
+names:
+  0: Bacterial_Wilt
+  1: Processed_blight
+  2: Healthy
